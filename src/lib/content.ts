@@ -11,16 +11,6 @@ export const HERO = {
 
 export const EXPERIENCE = [
   {
-    title: "Lab Technician",
-    org: "Tezerakt Inc.",
-    period: "Jul 2025 – Present",
-    bullets: [
-      "Diagnose Windows/Linux issues and reduce downtime with faster triage.",
-      "Configure/debug wired + wireless networking (DNS, DHCP, IPv4/IPv6).",
-      "Image and deploy devices with consistent standards and asset tracking.",
-    ],
-  },
-  {
     title: "Technical Lead Intern",
     org: "City of San José",
     period: "Jan 2025 – Jun 2025",
